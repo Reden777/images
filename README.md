@@ -14,3 +14,5 @@ As of 12 May 2026, DALLE-2 and DALLE-3 are no longer in public access.<br>The re
 `chatgpt` is the free chatgpt.com image generator. The current image on it was made on 3 November 2026, which probably means GPT Image 2.5 Flare.
 
 `gpt-image-25_max` uses "max" quality. As it's not 2.6 yet, then there's no complexity parameter. When that time comes, I will probably set it to max too.
+
+Newly generated images on sunburst are 1920x1920, excepting on sunburstmax.py, where edited images just 1024x1024. However, after seeing excellent results at 1920x1920, I recommend dsunburstmax.py to make sure both methods are better.
